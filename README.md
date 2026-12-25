@@ -9,21 +9,10 @@ project kept on a desk, with a team and its history.
 
 ## Install
 
-In Claude Code:
+In Claude, open the plugin directory and search for "AI Desk One Office". In Claude Code, add this
+repository (dusan-boop/ai-desk-one-office) as a plugin marketplace and install the plugin named ai-desk-one-office.
 
-```
-claude plugin marketplace add dusan-boop/ai-desk-one-office
-claude plugin install ai-desk-one-office@ai-desk-one-office
-```
-
-Then start a session and say what you want to make, or run `/ai-desk-one-office:start-a-project`.
-
-## Try it from a local copy
-
-```
-claude plugin validate ./ai-desk-plugin
-claude --plugin-dir ./ai-desk-plugin/plugins/ai-desk
-```
+Then start a conversation and say what you want to make. The skill "start-a-project" takes it from there.
 
 ## What it asks
 
