@@ -7,23 +7,9 @@ history of every change.
 It runs in your own Claude. Nothing is sent to us. When you are done it shows you a link, in case you want the
 project kept on a desk, with a team and its history.
 
-## Install
+## How to use it
 
-In Claude Code:
-
-```
-claude plugin marketplace add dusan-boop/ai-desk-one-office
-claude plugin install ai-desk-one-office@ai-desk-one-office
-```
-
-Then start a session and say what you want to make, or run `/ai-desk-one-office:start-a-project`.
-
-## Try it from a local copy
-
-```
-claude plugin validate ./ai-desk-plugin
-claude --plugin-dir ./ai-desk-plugin/plugins/ai-desk
-```
+Start a conversation and say what you want to make. The skill "start-a-project" takes it from there.
 
 ## What it asks
 
