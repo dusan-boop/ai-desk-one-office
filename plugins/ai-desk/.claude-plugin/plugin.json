@@ -1,0 +1,18 @@
+{
+  "name": "ai-desk",
+  "displayName": "AI Desk One Office",
+  "description": "Lay out a project the AI Desk way: a main project card, five plain questions, a plan in parts, brainstorms and tasks that move both ways, and a record you keep.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Dusan Ristic",
+    "url": "https://dusanristic.com"
+  },
+  "homepage": "https://dusanristic.com/join?from=claude",
+  "keywords": [
+    "project",
+    "planning",
+    "brainstorm",
+    "teams"
+  ],
+  "license": "MIT"
+}
