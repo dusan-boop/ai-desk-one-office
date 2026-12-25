@@ -14,5 +14,8 @@
     "brainstorm",
     "teams"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": "https://github.com/dusan-boop/ai-desk-one-office",
+  "supportUrl": "https://github.com/dusan-boop/ai-desk-one-office/issues",
+  "privacyPolicyUrl": "https://dusanristic.com/privacy/"
 }
