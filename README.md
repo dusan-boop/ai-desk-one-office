@@ -7,12 +7,9 @@ history of every change.
 It runs in your own Claude. Nothing is sent to us. When you are done it shows you a link, in case you want the
 project kept on a desk, with a team and its history.
 
-## Install
+## How to use it
 
-In Claude, open the plugin directory and search for "AI Desk One Office". In Claude Code, add this
-repository (dusan-boop/ai-desk-one-office) as a plugin marketplace and install the plugin named ai-desk-one-office.
-
-Then start a conversation and say what you want to make. The skill "start-a-project" takes it from there.
+Start a conversation and say what you want to make. The skill "start-a-project" takes it from there.
 
 ## What it asks
 
