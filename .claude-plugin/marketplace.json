@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "ai-desk",
+      "name": "ai-desk-one-office",
       "source": "./plugins/ai-desk",
       "description": "One skill that lays out your project the AI Desk way: a main project card, five plain questions, a plan in parts, and a record you keep.",
       "category": "productivity",

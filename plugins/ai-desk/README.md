@@ -13,10 +13,10 @@ In Claude Code:
 
 ```
 claude plugin marketplace add dusan-boop/ai-desk-one-office
-claude plugin install ai-desk@ai-desk-one-office
+claude plugin install ai-desk-one-office@ai-desk-one-office
 ```
 
-Then start a session and say what you want to make, or run `/ai-desk:start-a-project`.
+Then start a session and say what you want to make, or run `/ai-desk-one-office:start-a-project`.
 
 ## Try it from a local copy
 
